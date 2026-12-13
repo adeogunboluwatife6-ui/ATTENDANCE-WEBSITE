@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c37">
+  <title>Attendly | School attendance</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Attendly dashboard">
+        <span class="brand-mark">a</span>
+        <span class="brand-copy"><strong>attendly</strong><small>School workspace</small></span>
+      </a>
+      <div class="school-switcher">
+        <span class="school-seal">H</span>
+        <span><strong>Hillview Academy</strong><small>2026 / 2027 session</small></span>
+        <span class="switch-chevron">⌄</span>
+      </div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="side-nav" id="side-nav" aria-label="Main navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="help-tile"><span class="help-dot"></span><span><strong>All systems normal</strong><small>Last synced just now</small></span></div>
+        <button class="profile-button" id="profile-button" type="button" aria-label="Sign out">
+          <span class="avatar avatar-admin">BO</span>
+          <span class="profile-copy"><strong id="profile-name">Boluwatife O.</strong><small id="profile-role">School administrator</small></span>
+          <span class="profile-more">•••</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" type="button" aria-label="Open navigation">☰</button>
+        <div class="breadcrumbs"><span>Workspace</span><b>/</b><strong id="breadcrumb-page">Overview</strong></div>
+        <div class="top-actions">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="global-search" type="search" placeholder="Search students, classes..." aria-label="Search students and classes"><kbd>⌘ K</kbd></label>
+          <button class="icon-button notification-button" id="notifications-button" type="button" aria-label="Notifications">♧<i></i></button>
+          <span class="top-divider"></span>
+          <label class="role-switch"><span>Preview as</span><select id="role-select" aria-label="Preview portal as"><option value="admin">Admin</option><option value="teacher">Teacher</option><option value="student">Student</option></select></label>
+        </div>
+      </header>
+      <section class="page-content" id="page-content" aria-live="polite"></section>
+      <footer class="page-footer"><span>Attendly <span class="footer-dot">•</span> School attendance workspace</span><span>Demo data is saved on this device</span></footer>
+    </main>
+  </div>
+  <main class="auth-screen" id="auth-root" hidden></main>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
